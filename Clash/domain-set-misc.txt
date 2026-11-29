@@ -1,0 +1,5 @@
+payload:
+  - '66img.cc'
+  - '23img.com'
+  - 'pornhub.com'
+  - 'hl718.net'
