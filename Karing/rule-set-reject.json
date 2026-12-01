@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "appsflyer.com",
+        "doubleclick.net",
+        "mmstat.com"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "admarvel",
+        "admaster",
+        "adsage",
+        "adsmogo",
+        "adsrvmedia",
+        "adwords",
+        "adservice",
+        "domob",
+        "duomeng",
+        "dwtrack",
+        "guanggao",
+        "lianmeng",
+        "omgmta",
+        "openx",
+        "partnerad",
+        "supersonicads",
+        "umeng",
+        "zjtoolbar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "push.apple.com",
+        "cloudflare.com"
+      ]
+    }
+  ]
+}

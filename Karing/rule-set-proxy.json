@@ -1,0 +1,78 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "t.co",
+        "x.com",
+        "twimg.com",
+        "fb.me",
+        "fbcdn.net",
+        "youtu.be",
+        "ytimg.com",
+        "gstatic.com",
+        "ggpht.com",
+        "googlevideo.com",
+        "v2ex.com",
+        "medium.com",
+        "reddit.com",
+        "redd.it",
+        "imgur.com",
+        "pixiv.net",
+        "nytimes.com",
+        "nyt.com",
+        "bbc.com",
+        "bbc.co.uk",
+        "steamcommunity.com",
+        "twitch.tv",
+        "vimeo.com",
+        "tumblr.com",
+        "linkedin.com",
+        "licdn.com",
+        "mega.nz",
+        "archive.org",
+        "wikimedia.org",
+        "soundcloud.com",
+        "apps.apple.com",
+        "itunes.apple.com",
+        "blobstore.apple.com"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "google",
+        "gmail",
+        "youtube",
+        "facebook",
+        "twitter",
+        "instagram",
+        "whatsapp",
+        "telegram",
+        "github",
+        "blogspot",
+        "dropbox",
+        "wikipedia",
+        "pinterest",
+        "discord",
+        "openai",
+        "anthropic",
+        "netflix",
+        "spotify",
+        "amazon"
+      ]
+    },
+    {
+      "ip_cidr": [
+        "91.108.4.0/22",
+        "91.108.8.0/21",
+        "91.108.12.0/22",
+        "91.108.16.0/22",
+        "91.108.56.0/22",
+        "149.154.160.0/20",
+        "2001:67c:4e8::/48",
+        "2001:b28:f23d::/48",
+        "2001:b28:f23f::/48"
+      ]
+    }
+  ]
+}

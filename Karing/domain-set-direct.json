@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "captive.apple.com",
+        "linkbroad.com",
+        "wiportal.wiwide.com",
+        "suwangcloud.xyz",
+        "suwangyun.com",
+        "jiuyundl.com"
+      ]
+    }
+  ]
+}

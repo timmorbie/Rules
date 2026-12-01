@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "prl_naptd"
+      ]
+    },
+    {
+      "process_path": [
+        "/Applications/Parallels Desktop.app/Contents/MacOS/prl_naptd"
+      ]
+    }
+  ]
+}

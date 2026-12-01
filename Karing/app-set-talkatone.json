@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "xmpp-sjc-04-02.tktn.be",
+        "d.tktn.be",
+        "relay-sjc-04.tktn.be",
+        "xmpp-sjc-07-02.tktn.be",
+        "lb-iad-01.tktn.be",
+        "xmpp4.tktn.be",
+        "relay-sjc-07.tktn.be",
+        "relay-sjc-06.tktn.be",
+        "a1.tktn.be"
+      ]
+    }
+  ]
+}
