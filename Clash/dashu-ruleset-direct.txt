@@ -17,6 +17,7 @@ payload:
   - DOMAIN-SUFFIX,res.servicewechat.com
 
   # Toutiao App
+  - DOMAIN-SUFFIX,byteimg.com
   - DOMAIN-SUFFIX,lf-webcast-gr-sourcecdn.bytegecko.com
   - DOMAIN-SUFFIX,lf-tt-sourcecdn-tos.bytegecko.com
   - DOMAIN-SUFFIX,saveu5-normal-hl.zijieapi.com
