@@ -19,6 +19,8 @@ payload:
   # Toutiao App
   #- DOMAIN-SUFFIX,byteimg.com
   - DOMAIN-REGEX,^p[0-9]+-wmzz-sign\.byteimg\.com$
+  - DOMAIN-REGEX,^lf\d+-article\.itoutiaostatic\.com$
+  - DOMAIN-REGEX,^bsync\d+-normal-hl\.zijieapi\.com$
 
   - DOMAIN-SUFFIX,lf-webcast-gr-sourcecdn.bytegecko.com
   - DOMAIN-SUFFIX,lf-tt-sourcecdn-tos.bytegecko.com
