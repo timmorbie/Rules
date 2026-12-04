@@ -1,5 +1,5 @@
 payload:
-  - '66img.cc'
-  - '23img.com'
-  - 'pornhub.com'
-  - 'hl718.net'
+  - DOMAIN-SUFFIX,66img.cc
+  - DOMAIN-SUFFIX,23img.com
+  - DOMAIN-SUFFIX,pornhub.com
+  - DOMAIN-SUFFIX,hl718.net
