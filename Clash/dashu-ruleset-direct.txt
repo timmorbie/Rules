@@ -19,62 +19,55 @@ payload:
   # Toutiao App
   - DOMAIN-REGEX,^p[0-9]+-wmzz-sign\.byteimg\.com$
   - DOMAIN-REGEX,^p\d+-sign\.toutiaoimg\.com$
-  
+  - DOMAIN-REGEX,^p\d+-ttvideo\.toutiaoimg\.com$
+  - DOMAIN-REGEX,^p\d+-static-img\.toutiaoimg\.com$
+  - DOMAIN-REGEX,^p\d+-static-img\.toutiaoimg\.com$
+
   - DOMAIN-REGEX,^bot\d+-hl\.toutiaoapi\.com$
   - DOMAIN-REGEX,^mon\d+-misc-hl\.toutiaoapi\.com$
   - DOMAIN-REGEX,^api\d+-normal-xh\.toutiaoapi\.com$
   - DOMAIN-REGEX,^log\d+-normal-hl\.toutiaoapi\.com$
-  - DOMAIN-REGEX,^api\d+-normal-lq\.toutiaoapi\.com%$
+  - DOMAIN-REGEX,^api\d+-normal-lq\.toutiaoapi\.com$
   - DOMAIN-REGEX,^api\d+-normal-m-lq\.toutiaoapi\.com$
   - DOMAIN-REGEX,^search\d+-search-lq\.toutiaoapi\.com$
   - DOMAIN-REGEX,^frontier\d+-toutiao-hl\.toutiaoapi\.com$
 
+  - DOMAIN-REGEX,^lf\d+-article\.toutiaostatic\.com$
+  - DOMAIN-REGEX,^sf\d+-cdn-tos\.toutiaostatic\.com$
   - DOMAIN-REGEX,^lf\d+-article\.itoutiaostatic\.com$
   
-  
+  - DOMAIN-REGEX,^gecko\d+-hl\.zijieapi\.com$
+  - DOMAIN-REGEX,^gecko\d+-hj\.zijieapi\.com$
+  - DOMAIN-REGEX,^imapi\d+-oth-hl\.zijieapi\.com$
+  - DOMAIN-REGEX,^ma\d+-normal-hl\.zijieapi\.com$
   - DOMAIN-REGEX,^bsync\d+-normal-hl\.zijieapi\.com$
-  - DOMAIN-SUFFIX,saveu5-normal-hl.zijieapi.com
-  - DOMAIN-SUFFIX,gecko5-hj.zijieapi.com
-  - DOMAIN-SUFFIX,imapi5-oth-hl.zijieapi.com
-  - DOMAIN-SUFFIX,ma5-normal-hl.zijieapi.com
-  - DOMAIN-SUFFIX,gecko3-hl.zijieapi.com
-  - DOMAIN-SUFFIX,gecko5-hl.zijieapi.com
+  - DOMAIN-REGEX,^saveu\d+-normal-hl\.zijieapi\.com$
 
+  - DOMAIN-REGEX,^isaas\d+-normal-xh\.ecombdapi\.com$
+  - DOMAIN-REGEX,^isaas\d+-normal-hl\.ecombdapi\.com$
+  - DOMAIN-REGEX,^ecom\d+-normal-hl\.ecombdapi\.com$
+  - DOMAIN-REGEX,^ec\d+-core-hl\.ecombdapi\.com$
+
+  - DOMAIN-REGEX,^n\d+-lf-cdn-tos-ncdn\.bytegecko\.com$
+  - DOMAIN-REGEX,^n\d+-lf-tt-cdn-tos-ncdn\.bytegecko\.com$
 
   - DOMAIN-REGEX,^ecom\d+-normal-hl\.ecombdapai\.com$
   - DOMAIN-REGEX,^p\d+-cm-sign\.ecombdimg\.com$
 
+  - DOMAIN-REGEX,^lf\d+-static\.bytednsdoc\.com$
 
-  - DOMAIN-SUFFIX,lf-webcast-gr-sourcecdn.bytegecko.com
-  - DOMAIN-SUFFIX,lf-tt-sourcecdn-tos.bytegecko.com
-  
-  
-  - DOMAIN-SUFFIX,sf3-cdn-tos.bdxiguastatic.com
+  - DOMAIN-REGEX,^v\d+-cha\.toutiaovod\.com$
 
+  - DOMAIN-REGEX,^sf\d+-cdn-tos\.bdxiguastatic\.com$
+
+  - DOMAIN-REGEX,^lf\d+-short\.ibytedapm\.com$
   
-  - DOMAIN-SUFFIX,isaas5-normal-xh.ecombdapi.com
+  - DOMAIN-REGEX,^wiki\d+\.baike\.com$
   
-  - DOMAIN-SUFFIX,n98-lf-cdn-tos-ncdn.bytegecko.com
-  
-  
-  - DOMAIN-SUFFIX,isaas5-normal-hl.ecombdapi.com
-  - DOMAIN-SUFFIX,ecom5-normal-hl.ecombdapi.com
-  - DOMAIN-SUFFIX,ec5-core-hl.ecombdapi.com
-  - DOMAIN-SUFFIX,lf3-short.ibytedapm.com
-  
-  - DOMAIN-SUFFIX,v3-cha.toutiaovod.com
   - DOMAIN-SUFFIX,m.baike.com
-
-  - DOMAIN-SUFFIX,sf3-cdn-tos.toutiaostatic.com
+  - DOMAIN-SUFFIX,lf-webcast-gr-sourcecdn.bytegecko.com
+  - DOMAIN-SUFFIX,lf-tt-sourcecdn-tos.bytegecko.com  
   
-  
-  - DOMAIN-SUFFIX,v26-cha.toutiaovod.com
-  - DOMAIN-SUFFIX,wiki5.baike.com
-  
-  
-  - DOMAIN-SUFFIX,lf5-article.toutiaostatic.com
-  
-
   # Hotel Apps
   - DOMAIN-SUFFIX,gatewaydsapprd.marriott.com
 
