@@ -2,10 +2,10 @@ payload:
   - DOMAIN-SUFFIX,captive.apple.com
   - DOMAIN-SUFFIX,linkbroad.com
   - DOMAIN-SUFFIX,wiportal.wiwide.com
-  - DOMAIN-SUFFIX,suwangcloud.xyz
-
+  
   # AirPort
   - DOMAIN-SUFFIX,suwangyun.com
+  - DOMAIN-SUFFIX,suwangcloud.xyz
   - DOMAIN-SUFFIX,jiuyundl.com
 
   # Wechat Mini Program

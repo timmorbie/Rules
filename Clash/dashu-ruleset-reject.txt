@@ -1,12 +1,12 @@
 payload:
-  - 'launchdarkly.com'
-  - 'static.parallels.com'
-  - 'ingest.us.sentry.io'
-  - 'collect.tealiumiq.com'
-  - 'external-content.duckduckgo.com'
-  - 'staticcdn.duckduckgo.com'
-  - 'improving.duckduckgo.com'
-  - 'jddebug.com'
+  - DOMAIN-SUFFIX,launchdarkly.com
+  - DOMAIN-SUFFIX,static.parallels.com
+  - DOMAIN-SUFFIX,ingest.us.sentry.io
+  - DOMAIN-SUFFIX,collect.tealiumiq.com
+  - DOMAIN-SUFFIX,external-content.duckduckgo.com
+  - DOMAIN-SUFFIX,staticcdn.duckduckgo.com
+  - DOMAIN-SUFFIX,improving.duckduckgo.com
+  - DOMAIN-SUFFIX,jddebug.com
 
 
 
