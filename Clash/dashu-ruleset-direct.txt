@@ -23,6 +23,7 @@ payload:
   - DOMAIN-REGEX,^api\d+-normal-m-lq\.toutiaoapai\.com$
   - DOMAIN-REGEX,^bsync\d+-normal-hl\.zijieapi\.com$
   - DOMAIN-REGEX,^ecom\d+-normal-hl\.ecombdapai\.com$
+  - DOMAIN-REGEX,^p\d+-cm-sign\.ecombdimg\.com$
 
   - DOMAIN-SUFFIX,lf-webcast-gr-sourcecdn.bytegecko.com
   - DOMAIN-SUFFIX,lf-tt-sourcecdn-tos.bytegecko.com
