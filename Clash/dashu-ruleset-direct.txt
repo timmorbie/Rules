@@ -1,0 +1,59 @@
+payload:
+  - DOMAIN-SUFFIX,captive.apple.com
+  - DOMAIN-SUFFIX,linkbroad.com
+  - DOMAIN-SUFFIX,wiportal.wiwide.com
+  - DOMAIN-SUFFIX,suwangcloud.xyz
+
+  # AirPort
+  - DOMAIN-SUFFIX,suwangyun.com
+  - DOMAIN-SUFFIX,jiuyundl.com
+
+  # Wechat Mini Program
+  - DOMAIN-SUFFIX,amp-api.apps.apple.com
+  - DOMAIN-SUFFIX,sh.servicewechat.com
+  - DOMAIN-SUFFIX,npsw.linglongtop.com
+  - DOMAIN-SUFFIX,asgas.anshunholdinggroup.com
+  - DOMAIN-SUFFIX,report-online.sh.wxgateway.com
+  - DOMAIN-SUFFIX,res.servicewechat.com
+
+  # Toutiao App
+  - DOMAIN-SUFFIX,lf-webcast-gr-sourcecdn.bytegecko.com
+  - DOMAIN-SUFFIX,lf-tt-sourcecdn-tos.bytegecko.com
+  - DOMAIN-SUFFIX,saveu5-normal-hl.zijieapi.com
+  - DOMAIN-SUFFIX,bot5-hl.toutiaoapi.com
+  - DOMAIN-SUFFIX,sf3-cdn-tos.bdxiguastatic.com
+  - DOMAIN-SUFFIX,p3-sign.toutiaoimg.com
+  - DOMAIN-SUFFIX,gecko5-hj.zijieapi.com
+  - DOMAIN-SUFFIX,isaas5-normal-xh.ecombdapi.com
+  - DOMAIN-SUFFIX,api5-normal-xh.toutiaoapi.com
+  - DOMAIN-SUFFIX,n98-lf-cdn-tos-ncdn.bytegecko.com
+  - DOMAIN-SUFFIX,mon11-misc-hl.toutiaoapi.com
+  - DOMAIN-SUFFIX,imapi5-oth-hl.zijieapi.com
+  - DOMAIN-SUFFIX,api3-normal-lq.toutiaoapi.com
+  - DOMAIN-SUFFIX,isaas5-normal-hl.ecombdapi.com
+  - DOMAIN-SUFFIX,ecom5-normal-hl.ecombdapi.com
+  - DOMAIN-SUFFIX,ec5-core-hl.ecombdapi.com
+  - DOMAIN-SUFFIX,lf3-short.ibytedapm.com
+  - DOMAIN-SUFFIX,api5-normal-lq.toutiaoapi.com
+  - DOMAIN-SUFFIX,v3-cha.toutiaovod.com
+  - DOMAIN-SUFFIX,m.baike.com
+  - DOMAIN-SUFFIX,log0-normal-hl.toutiaoapi.com
+  - DOMAIN-SUFFIX,api3-normal-xh.toutiaoapi.com
+  - DOMAIN-SUFFIX,search3-search-lq.toutiaoapi.com
+  - DOMAIN-SUFFIX,sf3-cdn-tos.toutiaostatic.com
+  - DOMAIN-SUFFIX,ma5-normal-hl.zijieapi.com
+  - DOMAIN-SUFFIX,search5-search-lq.toutiaoapi.com
+  - DOMAIN-SUFFIX,v26-cha.toutiaovod.com
+  - DOMAIN-SUFFIX,wiki5.baike.com
+  - DOMAIN-SUFFIX,api3-normal-m-lq.toutiaoapi.com
+  - DOMAIN-SUFFIX,gecko3-hl.zijieapi.com
+  - DOMAIN-SUFFIX,gecko5-hl.zijieapi.com
+  - DOMAIN-SUFFIX,lf5-article.toutiaostatic.com
+  - DOMAIN-SUFFIX,frontier100-toutiao-hl.toutiaoapi.com
+
+  # Hotel Apps
+  - DOMAIN-SUFFIX,gatewaydsapprd.marriott.com
+
+  # Tencent
+  - IP-CIDR,43.130.30.247,no-resolve
+  
