@@ -1,0 +1,10 @@
+payload:
+  - DOMAIN-SUFFIX,web.voice.telephony.goog
+
+  - PROCESS-NAME,Muse
+  - PROCESS-NAME,Gemini
+  - PROCESS-NAME,Claude Helper
+
+  - PROCESS-PATH,/Applications/Muse.app/Contents/MacOS/Muse
+  - PROCESS-PATH,/Applications/Geini.app/Contents/MacOS/Gemini
+  - PROCESS-PATH,/Applications/Claude.app/Contents/Frameworks/Claude Helper.app/Contents/MacOS/Claude Helper
