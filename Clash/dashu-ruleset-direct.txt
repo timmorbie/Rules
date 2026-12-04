@@ -17,47 +17,63 @@ payload:
   - DOMAIN-SUFFIX,res.servicewechat.com
 
   # Toutiao App
-  #- DOMAIN-SUFFIX,byteimg.com
   - DOMAIN-REGEX,^p[0-9]+-wmzz-sign\.byteimg\.com$
+  - DOMAIN-REGEX,^p\d+-sign\.toutiaoimg\.com$
+  
+  - DOMAIN-REGEX,^bot\d+-hl\.toutiaoapi\.com$
+  - DOMAIN-REGEX,^mon\d+-misc-hl\.toutiaoapi\.com$
+  - DOMAIN-REGEX,^api\d+-normal-xh\.toutiaoapi\.com$
+  - DOMAIN-REGEX,^log\d+-normal-hl\.toutiaoapi\.com$
+  - DOMAIN-REGEX,^api\d+-normal-lq\.toutiaoapi\.com%$
+  - DOMAIN-REGEX,^api\d+-normal-m-lq\.toutiaoapi\.com$
+  - DOMAIN-REGEX,^search\d+-search-lq\.toutiaoapi\.com$
+  - DOMAIN-REGEX,^frontier\d+-toutiao-hl\.toutiaoapi\.com$
+
   - DOMAIN-REGEX,^lf\d+-article\.itoutiaostatic\.com$
-  - DOMAIN-REGEX,^api\d+-normal-m-lq\.toutiaoapai\.com$
+  
+  
   - DOMAIN-REGEX,^bsync\d+-normal-hl\.zijieapi\.com$
+  - DOMAIN-SUFFIX,saveu5-normal-hl.zijieapi.com
+  - DOMAIN-SUFFIX,gecko5-hj.zijieapi.com
+  - DOMAIN-SUFFIX,imapi5-oth-hl.zijieapi.com
+  - DOMAIN-SUFFIX,ma5-normal-hl.zijieapi.com
+  - DOMAIN-SUFFIX,gecko3-hl.zijieapi.com
+  - DOMAIN-SUFFIX,gecko5-hl.zijieapi.com
+
+
   - DOMAIN-REGEX,^ecom\d+-normal-hl\.ecombdapai\.com$
   - DOMAIN-REGEX,^p\d+-cm-sign\.ecombdimg\.com$
 
+
   - DOMAIN-SUFFIX,lf-webcast-gr-sourcecdn.bytegecko.com
   - DOMAIN-SUFFIX,lf-tt-sourcecdn-tos.bytegecko.com
-  - DOMAIN-SUFFIX,saveu5-normal-hl.zijieapi.com
-  - DOMAIN-SUFFIX,bot5-hl.toutiaoapi.com
+  
+  
   - DOMAIN-SUFFIX,sf3-cdn-tos.bdxiguastatic.com
-  - DOMAIN-SUFFIX,p3-sign.toutiaoimg.com
-  - DOMAIN-SUFFIX,gecko5-hj.zijieapi.com
+
+  
   - DOMAIN-SUFFIX,isaas5-normal-xh.ecombdapi.com
-  - DOMAIN-SUFFIX,api5-normal-xh.toutiaoapi.com
+  
   - DOMAIN-SUFFIX,n98-lf-cdn-tos-ncdn.bytegecko.com
-  - DOMAIN-SUFFIX,mon11-misc-hl.toutiaoapi.com
-  - DOMAIN-SUFFIX,imapi5-oth-hl.zijieapi.com
-  - DOMAIN-SUFFIX,api3-normal-lq.toutiaoapi.com
+  
+  
   - DOMAIN-SUFFIX,isaas5-normal-hl.ecombdapi.com
   - DOMAIN-SUFFIX,ecom5-normal-hl.ecombdapi.com
   - DOMAIN-SUFFIX,ec5-core-hl.ecombdapi.com
   - DOMAIN-SUFFIX,lf3-short.ibytedapm.com
-  - DOMAIN-SUFFIX,api5-normal-lq.toutiaoapi.com
+  
   - DOMAIN-SUFFIX,v3-cha.toutiaovod.com
   - DOMAIN-SUFFIX,m.baike.com
-  - DOMAIN-SUFFIX,log0-normal-hl.toutiaoapi.com
-  - DOMAIN-SUFFIX,api3-normal-xh.toutiaoapi.com
-  - DOMAIN-SUFFIX,search3-search-lq.toutiaoapi.com
+
   - DOMAIN-SUFFIX,sf3-cdn-tos.toutiaostatic.com
-  - DOMAIN-SUFFIX,ma5-normal-hl.zijieapi.com
-  - DOMAIN-SUFFIX,search5-search-lq.toutiaoapi.com
+  
+  
   - DOMAIN-SUFFIX,v26-cha.toutiaovod.com
   - DOMAIN-SUFFIX,wiki5.baike.com
-  - DOMAIN-SUFFIX,api3-normal-m-lq.toutiaoapi.com
-  - DOMAIN-SUFFIX,gecko3-hl.zijieapi.com
-  - DOMAIN-SUFFIX,gecko5-hl.zijieapi.com
+  
+  
   - DOMAIN-SUFFIX,lf5-article.toutiaostatic.com
-  - DOMAIN-SUFFIX,frontier100-toutiao-hl.toutiaoapi.com
+  
 
   # Hotel Apps
   - DOMAIN-SUFFIX,gatewaydsapprd.marriott.com
