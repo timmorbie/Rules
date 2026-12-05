@@ -1,10 +1,19 @@
 payload:
+  
+  # Meta Muse
+  - PROCESS-NAME,Muse
+  - PROCESS-PATH,/Applications/Muse.app/Contents/MacOS/Muse
+  - DOMAIN-SUFFIX,meta.graph.meta.com
+
+  # Google Gemini
+  - PROCESS-NAME,Gemini
+  - PROCESS-PATH,/Applications/Geini.app/Contents/MacOS/Gemini
+
+  # Google Voice
   - DOMAIN-SUFFIX,web.voice.telephony.goog
 
-  - PROCESS-NAME,Muse
-  - PROCESS-NAME,Gemini
+  # Claude
   - PROCESS-NAME,Claude Helper
-
-  - PROCESS-PATH,/Applications/Muse.app/Contents/MacOS/Muse
-  - PROCESS-PATH,/Applications/Geini.app/Contents/MacOS/Gemini
   - PROCESS-PATH,/Applications/Claude.app/Contents/Frameworks/Claude Helper.app/Contents/MacOS/Claude Helper
+
+  

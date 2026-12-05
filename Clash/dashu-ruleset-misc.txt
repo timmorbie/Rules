@@ -3,3 +3,4 @@ payload:
   - DOMAIN-SUFFIX,23img.com
   - DOMAIN-SUFFIX,pornhub.com
   - DOMAIN-SUFFIX,hl718.net
+  - DOMAIN-SUFFIX,hl718.com
