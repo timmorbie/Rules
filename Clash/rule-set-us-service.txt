@@ -7,6 +7,8 @@ payload:
 
   # Google Gemini
   - PROCESS-NAME,Gemini
+  - PROCESS-NAME,GeminiAppLauncher
+  - PROCESS-PATH,/Applications/Gemini.app/Contents/Helpers/GeminiAppLauncher.app/Contents/MacOS/GeminiAppLauncher
   - PROCESS-PATH,/Applications/Geini.app/Contents/MacOS/Gemini
 
   # Google Voice
