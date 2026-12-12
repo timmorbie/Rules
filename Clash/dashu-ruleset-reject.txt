@@ -8,5 +8,45 @@ payload:
   - DOMAIN-SUFFIX,improving.duckduckgo.com
   - DOMAIN-SUFFIX,jddebug.com
 
+  - DOMAIN-SUFFIX,lf-normal-gr-sourcecdn.bytegecko.com
+  - DOMAIN-SUFFIX,abtest3-misc-lq.zijieapi.com
+  - DOMAIN-SUFFIX,bytegate.zijieapi.com
+  - DOMAIN-SUFFIX,praisewindow.ugsdk.cn
+  - DOMAIN-SUFFIX,snssdk.com
+  - DOMAIN-SUFFIX,app-alpha.bytedance.net
+  - DOMAIN-SUFFIX,i-lq.snssdk.com
+  - DOMAIN-SUFFIX,mktm.jd.com
+  - DOMAIN-SUFFIX,lyxen.cn
+  - DOMAIN-SUFFIX,sjdl.dzhsj.cn
+  - DOMAIN-SUFFIX,cube.weixinbridge.com
+  - DOMAIN-SUFFIX,puui.qpic.cn
+  - DOMAIN-SUFFIX,vpic-cover.puui.qpic.cn
+  - DOMAIN-SUFFIX,ecombdapi.com 
 
+   - DOMAIN-REGEX,^abtest\d+-misc-lq\.zijieapi\.com$
 
+  - IP-CIDR,153.3.235.38,no-resolve
+  - IP-CIDR,153.3.235.19,no-resolve
+  - IP-CIDR,157.255.4.58,no-resolve
+  - IP-CIDR,157.255.218.51,no-resolve
+  - IP-CIDR,157.255.4.155,no-resolve
+  - IP-CIDR,157.255.4.239,no-resolve
+  - IP-CIDR,153.3.235.98,no-resolve
+  - IP-CIDR,101.67.0.52,no-resolve
+  - IP-CIDR,116.162.38.99,no-resolve
+  - IP-CIDR,157.255.4.215,no-resolve
+  - IP-CIDR,157.255.218.78,no-resolve
+  - IP-CIDR,157.255.4.69,no-resolve
+  - IP-CIDR,153.3.235.78,no-resolve
+  - IP-CIDR,153.3.235.17,no-resolve
+  - IP-CIDR,163.177.46.108,no-resolve
+  - IP-CIDR,111.63.61.101,no-resolve
+  - IP-CIDR,122.14.229.111,no-resolve
+  - IP-CIDR,122.14.236.92,no-resolve
+  - IP-CIDR,119.167.234.214,no-resolve  
+  - IP-CIDR,8.134.240.5,no-resolve
+  - IP-CIDR,101.126.58.201,no-resolve
+  - IP-CIDR,110.249.199.75,no-resolve
+  - IP-CIDR,111.225.147.191,no-resolve
+  - IP-CIDR,8.134.241.7,no-resolve
+  - IP-CIDR,112.53.55.225,no-resolve

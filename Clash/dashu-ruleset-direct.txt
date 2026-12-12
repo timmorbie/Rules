@@ -2,6 +2,9 @@ payload:
   - DOMAIN-SUFFIX,captive.apple.com
   - DOMAIN-SUFFIX,linkbroad.com
   - DOMAIN-SUFFIX,wiportal.wiwide.com
+
+  # Bank
+  - DOMAIN-SUFFIX,mppra.paas.cmbchina.com
   
   # AirPort
   - DOMAIN-SUFFIX,suwangyun.com
