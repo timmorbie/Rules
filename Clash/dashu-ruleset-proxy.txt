@@ -21,3 +21,7 @@ payload:
   # Homebrew
   - PROCESS-NAME,Homebrew
   - PROCESS-PATH,/Applications/Homebrew.app/Contents/MacOS/Homebrew
+
+  # Google Drive
+  - PROCESS-NAME,Google Drive
+  - PROCESS-PATH,/Applications/Google Drive.app/Contents/MacOS/Google Drive
