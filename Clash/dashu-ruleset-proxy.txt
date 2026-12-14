@@ -25,3 +25,9 @@ payload:
   # Google Drive
   - PROCESS-NAME,Google Drive
   - PROCESS-PATH,/Applications/Google Drive.app/Contents/MacOS/Google Drive
+
+  # Visual Studio Code 
+  - PROCESS-NAME,Code Helper
+  - PROCESS-PATH,/Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper
+
+  
