@@ -1,4 +1,55 @@
 payload:
+
+  # 261218.2044
+  - DOMAIN-KEYWORD,cdn-tos-ncdn
+
+  - DOMAIN-SUFFIX,cf-gl.qiezibenpao.com
+  - DOMAIN-SUFFIX,^n\d+-lf-tt-cdn-tos-ncdn\.bytegecko\.com$
+  - DOMAIN-SUFFIX,gala.convection.cn
+  - DOMAIN-SUFFIX,ldhy.click
+  - DOMAIN-SUFFIX,^lf\d+-tt-cdn-tos-ncdn\.bytegecko.\com$
+  - DOMAIN-SUFFIX,^n\d+-lf-tt-cdn-tos-ncdn\.bytegecko\.com$
+  - DOMAIN-SUFFIX,^lf\d+-tt-cdn-tos-ncdn\.bytegecko\.com$
+  - DOMAIN-SUFFIX,dhy.click
+  - DOMAIN-SUFFIX,nisportal.10010.com
+  - DOMAIN-SUFFIX,qrstuvwxyzab.com
+  - DOMAIN-SUFFIX,wmzfylgdsz.com
+  - DOMAIN-SUFFIX,pureniox.cn
+  - DOMAIN-SUFFIX,enrichgw.10010.com
+  - DOMAIN-SUFFIX,norglo.cn
+  - DOMAIN-SUFFIX,0kkkkkt.com
+  - DOMAIN-SUFFIX,ecombdapi.com
+  - DOMAIN-SUFFIX,lf-webcast-gr-sourcecdn.bytegecko.com
+  
+  - DOMAIN-REGEX,^p\d+\.douyinpic\.com$
+  - DOMAIN-REGEX,^sf\d+-cdn-tos\.toutiaostatic\.com$
+  - DOMAIN-REGEX,^tnc\d+-alisc\d+\.zijieapi\.com$
+
+  # 261213.1632
+  - DOMAIN-REGEX,^webcast\d+-open-hl\.douyin\.com$
+  - DOMAIN-REGEX,^v\d+-tt\.toutiaovod\.com$
+  - DOMAIN-REGEX,^rtlog\d+-applog-hl\.toutiaoapi\.com$
+  - DOMAIN-REGEX,^tnc\d+-alisc\d+\.zijieapi\.com$
+  - DOMAIN-REGEX,^p\d+-aio\.ecombdimg\.com$
+  - DOMAIN-REGEX,^v\d+\.toutiaovod\.com$
+
+  - IP-CIDR,112.53.48.40,no-resolve
+  - IP-CIDR,101.126.57.12,no-resolve
+
+  - DOMAIN-SUFFIX,tr.byteurl.cn
+  - DOMAIN-SUFFIX,sjxydc.com
+  - DOMAIN-SUFFIX,tnc0-alisc1.zijieapi.com
+  - DOMAIN-SUFFIX,vod-settings.bytedanceapi.com
+  - DOMAIN-SUFFIX,eos.central-suzhou.cmecloud.cn
+  - DOMAIN-SUFFIX,content-open.douyin.com
+  - DOMAIN-SUFFIX,mobilegw.alipay.com
+  - DOMAIN-SUFFIX,pitaya.bytedance.com
+  - DOMAIN-SUFFIX,jr-ad.ctrip.com
+  - DOMAIN-SUFFIX,zlink.ugsdk.cn
+  - DOMAIN-SUFFIX,report-online.sh.wxgateway.com
+  - DOMAIN-SUFFIX,api-test.uzhaostudio.cn
+
+  #261212.1200
   - DOMAIN-SUFFIX,launchdarkly.com
   - DOMAIN-SUFFIX,static.parallels.com
   - DOMAIN-SUFFIX,ingest.us.sentry.io
