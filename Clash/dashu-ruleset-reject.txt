@@ -4,12 +4,8 @@ payload:
   - DOMAIN-KEYWORD,cdn-tos-ncdn
 
   - DOMAIN-SUFFIX,cf-gl.qiezibenpao.com
-  - DOMAIN-SUFFIX,^n\d+-lf-tt-cdn-tos-ncdn\.bytegecko\.com$
   - DOMAIN-SUFFIX,gala.convection.cn
   - DOMAIN-SUFFIX,ldhy.click
-  - DOMAIN-SUFFIX,^lf\d+-tt-cdn-tos-ncdn\.bytegecko.\com$
-  - DOMAIN-SUFFIX,^n\d+-lf-tt-cdn-tos-ncdn\.bytegecko\.com$
-  - DOMAIN-SUFFIX,^lf\d+-tt-cdn-tos-ncdn\.bytegecko\.com$
   - DOMAIN-SUFFIX,dhy.click
   - DOMAIN-SUFFIX,nisportal.10010.com
   - DOMAIN-SUFFIX,qrstuvwxyzab.com
@@ -20,7 +16,11 @@ payload:
   - DOMAIN-SUFFIX,0kkkkkt.com
   - DOMAIN-SUFFIX,ecombdapi.com
   - DOMAIN-SUFFIX,lf-webcast-gr-sourcecdn.bytegecko.com
-  
+
+  - DOMAIN-REGEX,^n\d+-lf-tt-cdn-tos-ncdn\.bytegecko\.com$
+  - DOMAIN-REGEX,^lf\d+-tt-cdn-tos-ncdn\.bytegecko.\com$
+  - DOMAIN-REGEX,^n\d+-lf-tt-cdn-tos-ncdn\.bytegecko\.com$
+  - DOMAIN-REGEX,^lf\d+-tt-cdn-tos-ncdn\.bytegecko\.com$  
   - DOMAIN-REGEX,^p\d+\.douyinpic\.com$
   - DOMAIN-REGEX,^sf\d+-cdn-tos\.toutiaostatic\.com$
   - DOMAIN-REGEX,^tnc\d+-alisc\d+\.zijieapi\.com$
